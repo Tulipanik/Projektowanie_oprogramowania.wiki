@@ -36,7 +36,11 @@ System operacyjny: [Windows, MacOS, Linux]
 
 # Dokumentacja
 
-<a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EUA3qLdq8GBHhPHg0bHHKJEB4VQMuEYzsIOaNasbDBCOrQ?e=DghO5N">Diagram komponentów</a>
+- <a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EUA3qLdq8GBHhPHg0bHHKJEB4VQMuEYzsIOaNasbDBCOrQ?e=DghO5N">Diagram komponentów</a>
 
-<a href="https://wutwaw-my.sharepoint.com/:f:/g/personal/01169558_pw_edu_pl/Eve0wpXuKs1PjxfgWmzYVq8BFeQ3Uo7I-EGbUkX7iR-mSA?e=KcrxIL">Diagramy klas backendu</a>
+- <a href="https://wutwaw-my.sharepoint.com/:f:/g/personal/01169558_pw_edu_pl/Eve0wpXuKs1PjxfgWmzYVq8BFeQ3Uo7I-EGbUkX7iR-mSA?e=KcrxIL">Diagramy klas backendu</a>
+
+- <a href="https://wutwaw-my.sharepoint.com/:f:/g/personal/01169558_pw_edu_pl/EjhuQo38lgVIvpA_3kWDzvEB6tah21UrScTGrLWYqbRuwg?e=a0R5qF">Diagramy klas frontendu</a>
+
+- <a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EWHESfE5pPZNmzc1EGfFqjkBeVZzhuYMnjuClLsQsRWTrQ?e=To3k4F">Dokumentacja API</a>
 
