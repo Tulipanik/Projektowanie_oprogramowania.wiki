@@ -42,5 +42,7 @@ System operacyjny: [Windows, MacOS, Linux]
 
 - <a href="https://wutwaw-my.sharepoint.com/:f:/g/personal/01169558_pw_edu_pl/EjhuQo38lgVIvpA_3kWDzvEB6tah21UrScTGrLWYqbRuwg?e=a0R5qF">Diagramy klas frontendu</a>
 
+- <a href="https://wutwaw-my.sharepoint.com/:u:/g/personal/01169558_pw_edu_pl/EQ9l60M3IkNArqi8x4i0_6cB_K9YIIIviwKpMdNkfzbY6Q?e=OaBgYv">Diagramy bazy danych</a>
+
 - <a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EWHESfE5pPZNmzc1EGfFqjkBeVZzhuYMnjuClLsQsRWTrQ?e=To3k4F">Dokumentacja API</a>
 
