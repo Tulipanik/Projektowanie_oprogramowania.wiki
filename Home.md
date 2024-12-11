@@ -36,7 +36,7 @@ System operacyjny: [Windows, MacOS, Linux]
 
 # Dokumentacja
 
-- <a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EUA3qLdq8GBHhPHg0bHHKJEB4VQMuEYzsIOaNasbDBCOrQ?e=DghO5N">Diagram komponentów</a>
+- <a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EVVJO3-nrldFmDqwMMg1mbYBGrT1nQiwrXRFh5IJpAubHw?e=CKRgaI">Diagram komponentów</a>
 
 - <a href="https://wutwaw-my.sharepoint.com/:f:/g/personal/01169558_pw_edu_pl/Eve0wpXuKs1PjxfgWmzYVq8BFeQ3Uo7I-EGbUkX7iR-mSA?e=KcrxIL">Diagramy klas backendu</a>
 
