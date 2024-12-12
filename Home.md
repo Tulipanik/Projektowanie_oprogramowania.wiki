@@ -46,3 +46,4 @@ System operacyjny: [Windows, MacOS, Linux]
 
 - <a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EWHESfE5pPZNmzc1EGfFqjkBeVZzhuYMnjuClLsQsRWTrQ?e=To3k4F">Dokumentacja API</a>
 
+- <a href="https://wutwaw-my.sharepoint.com/:b:/g/personal/01169558_pw_edu_pl/EX7DOYXsQ-ZNkKEGrRexEfIBB045bY7x83aeqM1tW_ro3Q?e=xBbWKu">Dokumentacja oficjalna</a>
